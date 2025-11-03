@@ -116,7 +116,7 @@ limitations under the License.
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>8.2.2.jre11</version>
+            <version>10.2.4.jre11</version>
         </dependency>
         <dependency>
             <groupId>software.amazon.awssdk</groupId>
